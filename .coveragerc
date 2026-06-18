@@ -1,0 +1,4 @@
+[run]
+source = ascii_art
+omit =
+    ascii_art/viewer.py
