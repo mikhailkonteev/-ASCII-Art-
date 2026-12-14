@@ -1,1 +1,4 @@
 Pillow>=11.3.0
+numpy>=1.23
+opencv-python>=4.8
+windows-curses>=2.3; sys_platform == "win32"

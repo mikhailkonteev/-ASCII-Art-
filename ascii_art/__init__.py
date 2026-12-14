@@ -1,4 +1,4 @@
-"""ASCII art converter package."""
+"""Конвертер ASCII-Art."""
 
 __all__ = ["__version__"]
 

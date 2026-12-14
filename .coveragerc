@@ -1,4 +1,6 @@
 [run]
 source = ascii_art
-omit =
-    ascii_art/viewer.py
+
+[report]
+show_missing = True
+fail_under = 80
